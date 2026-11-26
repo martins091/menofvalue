@@ -1,0 +1,10 @@
+export type Product = { id:string; name:string; category:string; price:number; description:string; image:string; badge?:string; colors:string[] }
+export const products: Product[] = [
+ {id:'field-jacket',name:'The Field Jacket',category:'Outerwear',price:248,description:'A durable cotton twill layer cut for movement and finished with considered utility.',image:'https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1000&q=85',badge:'Bestseller',colors:['Olive','Stone']},
+ {id:'everyday-oxford',name:'Everyday Oxford',category:'Shirts',price:98,description:'A substantial Oxford cloth shirt with a relaxed, easy-wearing silhouette.',image:'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=1000&q=85',colors:['White','Blue']},
+ {id:'heavyweight-tee',name:'Heavyweight Tee',category:'Essentials',price:58,description:'Dense, soft jersey. A dependable foundation for every day.',image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85',badge:'New',colors:['Black','Natural']},
+ {id:'canvas-trouser',name:'Canvas Trouser',category:'Trousers',price:138,description:'Straight-leg trousers in a quietly structured cotton canvas.',image:'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=1000&q=85',colors:['Khaki','Navy']},
+ {id:'wool-overshirt',name:'Wool Overshirt',category:'Outerwear',price:188,description:'Warm Italian wool and a clean, versatile profile for the colder months.',image:'https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=1000&q=85',colors:['Charcoal','Camel']},
+ {id:'daily-cap',name:'Daily Cap',category:'Accessories',price:42,description:'Six-panel cotton cap with an understated embroidered mark.',image:'https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=1000&q=85',colors:['Black','Olive']},
+]
+export function getProduct(id:string){ return products.find(product=>product.id===id) }
